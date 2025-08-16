@@ -19,20 +19,30 @@ It supports a wide range of mathematical operations with a clean UI and history 
 
 1. Clone the repository:
 
-   git clone https://github.com/your-username/Scientific-Calculator.git
-   cd calculator-app\frontend
+git clone https://github.com/your-username/Scientific-Calculator.git
+   
+cd calculator-app\frontend
+
+
 Install dependencies (including math.js):
 
 npm install
+
 npm install mathjs
 
+
 Start the development server:
+
 npm start
 
+
 Open your browser at:
+
 http://localhost:3000
 
+
 📖 Usage
+
 Enter numbers and operators by clicking the buttons.
 
 Use scientific buttons (sin, cos, tan, log, sqrt, ^) for advanced calculations.
@@ -41,7 +51,9 @@ Trigonometric functions automatically use degree mode.
 
 View previous calculations in the history panel and click them to reuse.
 
+
 🛠 Tech Stack
+
 React.js – UI components
 
 Math.js – expression evaluation & math functions
